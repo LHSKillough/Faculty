@@ -843,6 +843,12 @@ window.SITE_CONFIG = {
           "label": "Exam Calculator",
           "href": "https://script.google.com/a/macros/staff.lisd.net/s/AKfycbzoZ9dtkKkRdPDIJxP8Qb3rPLd7e3Rj-w_tjkOxUJv77t_YxBcKgBkmsskDy8dmp619gg/exec",
           "style": "primary"
+        },
+        {
+          "type": "button",
+          "label": "UIL No Pass No Play Exemptions",
+          "href": "https://docs.google.com/document/d/16z8WrUd7zlN4_DeWxprKGFVRSrkum9Fb/edit?usp=sharing&ouid=117506782495422317132&rtpof=true&sd=true",
+          "style": "primary"
         }
       ]
     },
