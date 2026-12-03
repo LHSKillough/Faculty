@@ -739,6 +739,7 @@ window.SITE_CONFIG = {
         {
           "type": "button",
           "label": "peri berman's awesome 15-15 timer",
+          "href": "https://lhskillough.github.io/Faculty/15-15-timer.html",
           "style": "primary"
         }
       ]
