@@ -877,10 +877,10 @@ window.SITE_CONFIG = {
       "label": "15-15 Timer",
       "desc": "Peri Berman's Awesome 15-15 Timer",
       "icon": "star",
-      "kind": "page",
+      "kind": "link",
       "home": true,
       "section": "Student Support",
-      "embed": "https://lhskillough.github.io/Faculty/15-15-timer.html"
+      "url": "https://lhskillough.github.io/Faculty/15-15-timer.html"
     }
   ]
 };
