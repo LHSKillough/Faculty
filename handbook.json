@@ -1,6 +1,6 @@
 {
   "title": "Faculty Handbook",
-  "fetched": "2026-12-02T22:07:54.549Z",
+  "fetched": "2026-12-03T21:52:12.221Z",
   "sections": [
     {
       "level": 0,
@@ -528,8 +528,8 @@
     },
     {
       "level": 2,
-      "title": "Covering Classes",
-      "anchor": "sec-17-covering-classes",
+      "title": "Covering Clas",
+      "anchor": "sec-17-covering-clas",
       "blocks": [
         {
           "type": "p",
@@ -809,6 +809,25 @@
             "Weekly PLC time - All core subject teams are expected to meet at least once a week for a minimum of 45 minutes. Non-core subject departments will need to establish a consistent schedule for PLC opportunities before or after school and submit the schedule to the presiding administrator. Administrators must be included on calendar invites for PLC meetings.",
             "Weekly lesson planning - Lesson planning occurs weekly with course subject teams at least once a week for a minimum of 45 minutes. This time is separate from PLC meetings and should be utilized for preparation and team collaboration on lessons. ",
             "Flex Days - In an effort to minimize before and after school faculty meetings, there will be occasional flex day meetings that occur on designated Wednesdays throughout the school year. These meetings will typically require 30 minutes maximum of your 90-min conference period on those Wednesdays. "
+          ]
+        },
+        {
+          "type": "p",
+          "html": "Parent Contact Log "
+        },
+        {
+          "type": "p",
+          "html": "All teachers are required to maintain an up-to-date parent contact log in their staff folder. Document each communication and attempted contact with a parent or guardian. Each entry must include the following information."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Date of contact or attempted contact",
+            "Student’s name",
+            "Name of the parent or guardian contacted",
+            "Brief description of the reason for contact",
+            "Method of contact, such as phone, email, or conference",
+            "Whether a response was received and, if so, a brief summary of the response"
           ]
         }
       ]
