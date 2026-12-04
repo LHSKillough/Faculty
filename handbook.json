@@ -1,6 +1,6 @@
 {
   "title": "Faculty Handbook",
-  "fetched": "2026-12-03T21:52:12.221Z",
+  "fetched": "2026-12-04T10:50:06.788Z",
   "sections": [
     {
       "level": 0,
@@ -810,11 +810,14 @@
             "Weekly lesson planning - Lesson planning occurs weekly with course subject teams at least once a week for a minimum of 45 minutes. This time is separate from PLC meetings and should be utilized for preparation and team collaboration on lessons. ",
             "Flex Days - In an effort to minimize before and after school faculty meetings, there will be occasional flex day meetings that occur on designated Wednesdays throughout the school year. These meetings will typically require 30 minutes maximum of your 90-min conference period on those Wednesdays. "
           ]
-        },
-        {
-          "type": "p",
-          "html": "Parent Contact Log "
-        },
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "title": "Parent Contact Log",
+      "anchor": "sec-37-parent-contact-log",
+      "blocks": [
         {
           "type": "p",
           "html": "All teachers are required to maintain an up-to-date parent contact log in their staff folder. Document each communication and attempted contact with a parent or guardian. Each entry must include the following information."
@@ -835,7 +838,7 @@
     {
       "level": 2,
       "title": "Staff Sign-In/Out Procedures",
-      "anchor": "sec-37-staff-sign-in-out-procedures",
+      "anchor": "sec-38-staff-sign-in-out-procedures",
       "blocks": [
         {
           "type": "p",
@@ -902,7 +905,7 @@
     {
       "level": 2,
       "title": "Staff Canvas Sites",
-      "anchor": "sec-38-staff-canvas-sites",
+      "anchor": "sec-39-staff-canvas-sites",
       "blocks": [
         {
           "type": "p",
@@ -917,7 +920,7 @@
     {
       "level": 2,
       "title": "Textbook Responsibilities",
-      "anchor": "sec-39-textbook-responsibilities",
+      "anchor": "sec-40-textbook-responsibilities",
       "blocks": [
         {
           "type": "p",
@@ -928,7 +931,7 @@
     {
       "level": 2,
       "title": "Workday Schedule",
-      "anchor": "sec-40-workday-schedule",
+      "anchor": "sec-41-workday-schedule",
       "blocks": [
         {
           "type": "p",
@@ -939,7 +942,7 @@
     {
       "level": 2,
       "title": "Tobacco/E-Cig Policy",
-      "anchor": "sec-41-tobacco-e-cig-policy",
+      "anchor": "sec-42-tobacco-e-cig-policy",
       "blocks": [
         {
           "type": "p",
@@ -950,7 +953,7 @@
     {
       "level": 2,
       "title": "Tutoring",
-      "anchor": "sec-42-tutoring",
+      "anchor": "sec-43-tutoring",
       "blocks": [
         {
           "type": "h",
@@ -984,13 +987,13 @@
     {
       "level": 1,
       "title": "Other Procedures",
-      "anchor": "sec-43-other-procedures",
+      "anchor": "sec-44-other-procedures",
       "blocks": []
     },
     {
       "level": 2,
       "title": "Announcements",
-      "anchor": "sec-44-announcements",
+      "anchor": "sec-45-announcements",
       "blocks": [
         {
           "type": "p",
@@ -1001,7 +1004,7 @@
     {
       "level": 2,
       "title": "Building Leadership Team",
-      "anchor": "sec-45-building-leadership-team",
+      "anchor": "sec-46-building-leadership-team",
       "blocks": [
         {
           "type": "p",
@@ -1012,7 +1015,7 @@
     {
       "level": 2,
       "title": "Building Maintenance",
-      "anchor": "sec-46-building-maintenance",
+      "anchor": "sec-47-building-maintenance",
       "blocks": [
         {
           "type": "p",
@@ -1023,7 +1026,7 @@
     {
       "level": 2,
       "title": "Bullying And Harassment",
-      "anchor": "sec-47-bullying-and-harassment",
+      "anchor": "sec-48-bullying-and-harassment",
       "blocks": [
         {
           "type": "p",
@@ -1034,7 +1037,7 @@
     {
       "level": 2,
       "title": "Calendar (School Activities)",
-      "anchor": "sec-48-calendar-school-activities",
+      "anchor": "sec-49-calendar-school-activities",
       "blocks": [
         {
           "type": "p",
@@ -1045,7 +1048,7 @@
     {
       "level": 2,
       "title": "Child Abuse",
-      "anchor": "sec-49-child-abuse",
+      "anchor": "sec-50-child-abuse",
       "blocks": [
         {
           "type": "p",
@@ -1056,7 +1059,7 @@
     {
       "level": 1,
       "title": "Classroom Policies",
-      "anchor": "sec-50-classroom-policies",
+      "anchor": "sec-51-classroom-policies",
       "blocks": [
         {
           "type": "p",
@@ -1067,7 +1070,7 @@
     {
       "level": 2,
       "title": "Classroom Maintenance",
-      "anchor": "sec-51-classroom-maintenance",
+      "anchor": "sec-52-classroom-maintenance",
       "blocks": [
         {
           "type": "p",
@@ -1090,7 +1093,7 @@
     {
       "level": 2,
       "title": "Classroom Supervision",
-      "anchor": "sec-52-classroom-supervision",
+      "anchor": "sec-53-classroom-supervision",
       "blocks": [
         {
           "type": "p",
@@ -1123,7 +1126,7 @@
     {
       "level": 2,
       "title": "Closed Campus-LISD Policy Fdf",
-      "anchor": "sec-53-closed-campus-lisd-policy-fdf",
+      "anchor": "sec-54-closed-campus-lisd-policy-fdf",
       "blocks": [
         {
           "type": "p",
@@ -1134,7 +1137,7 @@
     {
       "level": 1,
       "title": "Clubs And Organizations",
-      "anchor": "sec-54-clubs-and-organizations",
+      "anchor": "sec-55-clubs-and-organizations",
       "blocks": [
         {
           "type": "p",
@@ -1156,7 +1159,7 @@
     {
       "level": 2,
       "title": "Complaints & Grievances",
-      "anchor": "sec-55-complaints-grievances",
+      "anchor": "sec-56-complaints-grievances",
       "blocks": [
         {
           "type": "p",
@@ -1167,7 +1170,7 @@
     {
       "level": 2,
       "title": "Confidentiality (Verbal & Written)",
-      "anchor": "sec-56-confidentiality-verbal-written",
+      "anchor": "sec-57-confidentiality-verbal-written",
       "blocks": [
         {
           "type": "p",
@@ -1178,7 +1181,7 @@
     {
       "level": 2,
       "title": "Copyrighted Materials And Intellectual Property",
-      "anchor": "sec-57-copyrighted-materials-and-intellectual-p",
+      "anchor": "sec-58-copyrighted-materials-and-intellectual-p",
       "blocks": [
         {
           "type": "p",
@@ -1197,7 +1200,7 @@
     {
       "level": 2,
       "title": "Custodial Services",
-      "anchor": "sec-58-custodial-services",
+      "anchor": "sec-59-custodial-services",
       "blocks": [
         {
           "type": "p",
@@ -1208,13 +1211,13 @@
     {
       "level": 1,
       "title": "Cash Handling Procedures",
-      "anchor": "sec-59-cash-handling-procedures",
+      "anchor": "sec-60-cash-handling-procedures",
       "blocks": []
     },
     {
       "level": 2,
       "title": "Deposits Of Money",
-      "anchor": "sec-60-deposits-of-money",
+      "anchor": "sec-61-deposits-of-money",
       "blocks": [
         {
           "type": "p",
@@ -1225,7 +1228,7 @@
     {
       "level": 2,
       "title": "Fundraising Activities",
-      "anchor": "sec-61-fundraising-activities",
+      "anchor": "sec-62-fundraising-activities",
       "blocks": [
         {
           "type": "p",
@@ -1236,13 +1239,13 @@
     {
       "level": 1,
       "title": "Movies In The Classroom",
-      "anchor": "sec-62-movies-in-the-classroom",
+      "anchor": "sec-63-movies-in-the-classroom",
       "blocks": []
     },
     {
       "level": 2,
       "title": "Movie Policies",
-      "anchor": "sec-63-movie-policies",
+      "anchor": "sec-64-movie-policies",
       "blocks": [
         {
           "type": "p",
@@ -1284,13 +1287,13 @@
     {
       "level": 1,
       "title": "Other",
-      "anchor": "sec-64-other",
+      "anchor": "sec-65-other",
       "blocks": []
     },
     {
       "level": 2,
       "title": "PE Fitness Gram",
-      "anchor": "sec-65-pe-fitness-gram",
+      "anchor": "sec-66-pe-fitness-gram",
       "blocks": [
         {
           "type": "p",
@@ -1309,7 +1312,7 @@
     {
       "level": 2,
       "title": "Professional Conduct",
-      "anchor": "sec-66-professional-conduct",
+      "anchor": "sec-67-professional-conduct",
       "blocks": [
         {
           "type": "p",
@@ -1332,7 +1335,7 @@
     {
       "level": 2,
       "title": "Professional Conventions, Conferences, Etc.",
-      "anchor": "sec-67-professional-conventions-conferences-etc",
+      "anchor": "sec-68-professional-conventions-conferences-etc",
       "blocks": [
         {
           "type": "p",
@@ -1355,7 +1358,7 @@
     {
       "level": 2,
       "title": "Public Address (Pa) System",
-      "anchor": "sec-68-public-address-pa-system",
+      "anchor": "sec-69-public-address-pa-system",
       "blocks": [
         {
           "type": "p",
@@ -1366,7 +1369,7 @@
     {
       "level": 2,
       "title": "Purchasing Materials, Supplies, Etc.",
-      "anchor": "sec-69-purchasing-materials-supplies-etc",
+      "anchor": "sec-70-purchasing-materials-supplies-etc",
       "blocks": [
         {
           "type": "p",
@@ -1377,7 +1380,7 @@
     {
       "level": 2,
       "title": "Sponsorships",
-      "anchor": "sec-70-sponsorships",
+      "anchor": "sec-71-sponsorships",
       "blocks": [
         {
           "type": "p",
@@ -1388,7 +1391,7 @@
     {
       "level": 2,
       "title": "Social Media",
-      "anchor": "sec-71-social-media",
+      "anchor": "sec-72-social-media",
       "blocks": [
         {
           "type": "p",
@@ -1399,13 +1402,13 @@
     {
       "level": 1,
       "title": "Student Policies",
-      "anchor": "sec-72-student-policies",
+      "anchor": "sec-73-student-policies",
       "blocks": []
     },
     {
       "level": 2,
       "title": "Student Dress Code",
-      "anchor": "sec-73-student-dress-code",
+      "anchor": "sec-74-student-dress-code",
       "blocks": [
         {
           "type": "p",
@@ -1416,7 +1419,7 @@
     {
       "level": 2,
       "title": "Student ID’s",
-      "anchor": "sec-74-student-id-s",
+      "anchor": "sec-75-student-id-s",
       "blocks": [
         {
           "type": "p",
@@ -1435,7 +1438,7 @@
     {
       "level": 2,
       "title": "Student Personnel Communication Devices",
-      "anchor": "sec-75-student-personnel-communication-devices",
+      "anchor": "sec-76-student-personnel-communication-devices",
       "blocks": [
         {
           "type": "p",
@@ -1446,13 +1449,13 @@
     {
       "level": 1,
       "title": "Technology",
-      "anchor": "sec-76-technology",
+      "anchor": "sec-77-technology",
       "blocks": []
     },
     {
       "level": 2,
       "title": "Acceptable Use",
-      "anchor": "sec-77-acceptable-use",
+      "anchor": "sec-78-acceptable-use",
       "blocks": [
         {
           "type": "p",
@@ -1467,7 +1470,7 @@
     {
       "level": 2,
       "title": "Computer And Security Deadlines",
-      "anchor": "sec-78-computer-and-security-deadlines",
+      "anchor": "sec-79-computer-and-security-deadlines",
       "blocks": [
         {
           "type": "p",
@@ -1478,7 +1481,7 @@
     {
       "level": 2,
       "title": "Copyrighted Materials And Intellectual Property",
-      "anchor": "sec-79-copyrighted-materials-and-intellectual-p",
+      "anchor": "sec-80-copyrighted-materials-and-intellectual-p",
       "blocks": [
         {
           "type": "p",
@@ -1497,7 +1500,7 @@
     {
       "level": 1,
       "title": "TRIPS",
-      "anchor": "sec-80-trips",
+      "anchor": "sec-81-trips",
       "blocks": [
         {
           "type": "p",
@@ -1508,7 +1511,7 @@
     {
       "level": 2,
       "title": "Volunteering",
-      "anchor": "sec-81-volunteering",
+      "anchor": "sec-82-volunteering",
       "blocks": [
         {
           "type": "p",
@@ -1519,13 +1522,13 @@
     {
       "level": 1,
       "title": "Academics",
-      "anchor": "sec-82-academics",
+      "anchor": "sec-83-academics",
       "blocks": []
     },
     {
       "level": 2,
       "title": "ELIGIBILITY FOR STUDENTS/STATE LAW FOR UIL",
-      "anchor": "sec-83-eligibility-for-students-state-law-for-u",
+      "anchor": "sec-84-eligibility-for-students-state-law-for-u",
       "blocks": [
         {
           "type": "p",
@@ -1536,7 +1539,7 @@
     {
       "level": 2,
       "title": "Grading Guidelines",
-      "anchor": "sec-84-grading-guidelines",
+      "anchor": "sec-85-grading-guidelines",
       "blocks": [
         {
           "type": "p",
@@ -1547,7 +1550,7 @@
     {
       "level": 2,
       "title": "Grades/Gradebook",
-      "anchor": "sec-85-grades-gradebook",
+      "anchor": "sec-86-grades-gradebook",
       "blocks": [
         {
           "type": "p",
@@ -1587,7 +1590,7 @@
     {
       "level": 2,
       "title": "Assessment",
-      "anchor": "sec-86-assessment",
+      "anchor": "sec-87-assessment",
       "blocks": [
         {
           "type": "p",
@@ -1607,13 +1610,13 @@
     {
       "level": 1,
       "title": "Teacher Resources",
-      "anchor": "sec-87-teacher-resources",
+      "anchor": "sec-88-teacher-resources",
       "blocks": []
     },
     {
       "level": 2,
       "title": "Copy Machines And Supplies",
-      "anchor": "sec-88-copy-machines-and-supplies",
+      "anchor": "sec-89-copy-machines-and-supplies",
       "blocks": [
         {
           "type": "p",
@@ -1624,7 +1627,7 @@
     {
       "level": 2,
       "title": "Counseling Program",
-      "anchor": "sec-89-counseling-program",
+      "anchor": "sec-90-counseling-program",
       "blocks": [
         {
           "type": "p",
@@ -1635,7 +1638,7 @@
     {
       "level": 2,
       "title": "Videos",
-      "anchor": "sec-90-videos",
+      "anchor": "sec-91-videos",
       "blocks": [
         {
           "type": "p",
@@ -1994,7 +1997,7 @@
     {
       "level": 2,
       "title": "TEACHER SELF-CARE TIPS",
-      "anchor": "sec-91-teacher-self-care-tips",
+      "anchor": "sec-92-teacher-self-care-tips",
       "blocks": [
         {
           "type": "p",
@@ -2049,13 +2052,13 @@
     {
       "level": 1,
       "title": "Health & Safety",
-      "anchor": "sec-92-health-safety",
+      "anchor": "sec-93-health-safety",
       "blocks": []
     },
     {
       "level": 2,
       "title": "Disaster Alerts",
-      "anchor": "sec-93-disaster-alerts",
+      "anchor": "sec-94-disaster-alerts",
       "blocks": [
         {
           "type": "p",
@@ -2066,7 +2069,7 @@
     {
       "level": 2,
       "title": "Shelter",
-      "anchor": "sec-94-shelter",
+      "anchor": "sec-95-shelter",
       "blocks": [
         {
           "type": "p",
@@ -2077,7 +2080,7 @@
     {
       "level": 2,
       "title": "Evacuation",
-      "anchor": "sec-95-evacuation",
+      "anchor": "sec-96-evacuation",
       "blocks": [
         {
           "type": "p",
@@ -2098,7 +2101,7 @@
     {
       "level": 2,
       "title": "NURSE'S OFFICE",
-      "anchor": "sec-96-nurse-s-office",
+      "anchor": "sec-97-nurse-s-office",
       "blocks": [
         {
           "type": "p",
@@ -2109,7 +2112,7 @@
     {
       "level": 2,
       "title": "VISITORS",
-      "anchor": "sec-97-visitors",
+      "anchor": "sec-98-visitors",
       "blocks": [
         {
           "type": "p",
@@ -2124,13 +2127,13 @@
     {
       "level": 1,
       "title": "Attendance",
-      "anchor": "sec-98-attendance",
+      "anchor": "sec-99-attendance",
       "blocks": []
     },
     {
       "level": 2,
       "title": "STUDENT ATTENDANCE",
-      "anchor": "sec-99-student-attendance",
+      "anchor": "sec-100-student-attendance",
       "blocks": [
         {
           "type": "p",
@@ -2145,7 +2148,7 @@
     {
       "level": 2,
       "title": "STUDENT ATTENDANCE - PROCEDURES",
-      "anchor": "sec-100-student-attendance-procedures",
+      "anchor": "sec-101-student-attendance-procedures",
       "blocks": [
         {
           "type": "p",
@@ -2156,7 +2159,7 @@
     {
       "level": 2,
       "title": "STUDENT ABSENCES - CODING ABSENCES",
-      "anchor": "sec-101-student-absences-coding-absences",
+      "anchor": "sec-102-student-absences-coding-absences",
       "blocks": [
         {
           "type": "p",
@@ -2167,7 +2170,7 @@
     {
       "level": 2,
       "title": "STUDENT ATTENDANCE - FUNDING PERIOD REPORTING",
-      "anchor": "sec-102-student-attendance-funding-period-report",
+      "anchor": "sec-103-student-attendance-funding-period-report",
       "blocks": [
         {
           "type": "p",
@@ -2178,7 +2181,7 @@
     {
       "level": 2,
       "title": "STUDENT ATTENDANCE – NON-FUNDING PERIODS",
-      "anchor": "sec-103-student-attendance-non-funding-periods",
+      "anchor": "sec-104-student-attendance-non-funding-periods",
       "blocks": [
         {
           "type": "p",
@@ -2189,7 +2192,7 @@
     {
       "level": 2,
       "title": "STUDENT ABSENCES - MAKE UP WORK",
-      "anchor": "sec-104-student-absences-make-up-work",
+      "anchor": "sec-105-student-absences-make-up-work",
       "blocks": [
         {
           "type": "p",
@@ -2204,7 +2207,7 @@
     {
       "level": 2,
       "title": "STUDENT ATTENDANCE - UNEXCUSED ABSENCES",
-      "anchor": "sec-105-student-attendance-unexcused-absences",
+      "anchor": "sec-106-student-attendance-unexcused-absences",
       "blocks": [
         {
           "type": "p",
@@ -2215,7 +2218,7 @@
     {
       "level": 2,
       "title": "STUDENT ATTENDANCE – ABSENCE NOTES",
-      "anchor": "sec-106-student-attendance-absence-notes",
+      "anchor": "sec-107-student-attendance-absence-notes",
       "blocks": [
         {
           "type": "p",
@@ -2226,7 +2229,7 @@
     {
       "level": 2,
       "title": "STUDENT TARDIES",
-      "anchor": "sec-107-student-tardies",
+      "anchor": "sec-108-student-tardies",
       "blocks": [
         {
           "type": "p",
@@ -2327,7 +2330,7 @@
     {
       "level": 1,
       "title": "Discipline",
-      "anchor": "sec-108-discipline",
+      "anchor": "sec-109-discipline",
       "blocks": [
         {
           "type": "p",
@@ -2360,7 +2363,7 @@
     {
       "level": 2,
       "title": "DISCIPLINARY ACTIONS TAKEN BY ADMINISTRATION",
-      "anchor": "sec-109-disciplinary-actions-taken-by-administra",
+      "anchor": "sec-110-disciplinary-actions-taken-by-administra",
       "blocks": [
         {
           "type": "p",
@@ -2371,7 +2374,7 @@
     {
       "level": 2,
       "title": "CONFERENCE/COUNSELING",
-      "anchor": "sec-110-conference-counseling",
+      "anchor": "sec-111-conference-counseling",
       "blocks": [
         {
           "type": "p",
@@ -2382,7 +2385,7 @@
     {
       "level": 2,
       "title": "DETENTION",
-      "anchor": "sec-111-detention",
+      "anchor": "sec-112-detention",
       "blocks": [
         {
           "type": "p",
@@ -2393,7 +2396,7 @@
     {
       "level": 2,
       "title": "PLE",
-      "anchor": "sec-112-ple",
+      "anchor": "sec-113-ple",
       "blocks": [
         {
           "type": "p",
@@ -2404,7 +2407,7 @@
     {
       "level": 2,
       "title": "SUSPENSION",
-      "anchor": "sec-113-suspension",
+      "anchor": "sec-114-suspension",
       "blocks": [
         {
           "type": "p",
@@ -2415,7 +2418,7 @@
     {
       "level": 2,
       "title": "DISTRICT ALTERNATIVE EDUCATION PROGRAM",
-      "anchor": "sec-114-district-alternative-education-program",
+      "anchor": "sec-115-district-alternative-education-program",
       "blocks": [
         {
           "type": "p",
@@ -2426,7 +2429,7 @@
     {
       "level": 2,
       "title": "EXPLUSION",
-      "anchor": "sec-115-explusion",
+      "anchor": "sec-116-explusion",
       "blocks": [
         {
           "type": "p",
@@ -2441,7 +2444,7 @@
     {
       "level": 2,
       "title": "Quick links for helpful resources",
-      "anchor": "sec-116-quick-links-for-helpful-resources",
+      "anchor": "sec-117-quick-links-for-helpful-resources",
       "blocks": [
         {
           "type": "p",
