@@ -222,10 +222,10 @@ window.SITE_CONFIG = {
       "label": "Flex Day",
       "desc": "Mandatory meeting dates and resources.",
       "icon": "calendar",
-      "kind": "page",
+      "kind": "link",
       "home": true,
       "section": "Other Resources",
-      "body": "Flex Day meeting information, required resources, and follow-up items."
+      "url": "https://drive.google.com/drive/folders/17-WK9x61xRJMvkJYcWeZSol3K-NHhPdZ?usp=sharing"
     },
     {
       "id": "calendar",
